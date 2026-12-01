@@ -1,0 +1,16 @@
+{
+  "name": "ultimo-gol",
+  "version": "1.0.0",
+  "description": "Futebol multiplayer no navegador: 1x1 ou 2x2, e o campo encolhe a cada gol.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "socket.io": "^4.7.5"
+  }
+}
